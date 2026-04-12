@@ -1,5 +1,9 @@
 # PLAYBOOK.md Schema
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/PLAYBOOK-MD/playbook-schema)](https://github.com/PLAYBOOK-MD/playbook-schema/stargazers)
+[![npm](https://img.shields.io/npm/v/@playbook-md/schema)](https://www.npmjs.com/package/@playbook-md/schema)
+
 Machine-readable schema definitions for the [PLAYBOOK.md specification](https://github.com/PLAYBOOK-MD/playbook-spec).
 
 This repo provides:
